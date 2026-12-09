@@ -37,11 +37,9 @@
 
 /* Pricing layout: let the recommended plan carry the visual weight */
 @media(min-width:721px){
-  .plans{gap:28px;align-items:center}
-  .plan-card:not(.featured){background:transparent;border:0;border-radius:0;box-shadow:none;padding:30px 12px;overflow:visible}
-  .plan-card:not(.featured):hover{box-shadow:none;border-color:transparent}
-  .plan-card:not(.featured) .plan-rule{background:linear-gradient(90deg,transparent,var(--line),transparent)}
-  .plan-card.featured{background:linear-gradient(180deg,#fffdf7,#fff);padding-top:29px;padding-bottom:28px}
+  .plans{gap:16px;align-items:stretch}
+  .plan-card:not(.featured){background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 5px 20px rgba(17,56,53,.045);padding:25px 21px 24px;overflow:hidden}
+  .plan-card.featured{background:#fff;padding-top:24px;padding-bottom:23px}
 }
 /* Motion: distinct, restrained patterns across the page */
 @media (prefers-reduced-motion:no-preference){
