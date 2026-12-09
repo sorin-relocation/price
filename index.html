@@ -44,16 +44,22 @@
   html.motion-ready .hero h1{animation-delay:.08s}
   html.motion-ready .hero p{animation-delay:.16s}
   html.motion-ready .hero-brand{animation-delay:.24s}
-  html.motion-ready .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,.68,0,1);transition-delay:var(--reveal-delay,0ms)}
-  html.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
+  html.motion-ready .reveal{opacity:0;transform:translateY(34px) scale(.985);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.68,0,1);transition-delay:var(--reveal-delay,0ms)}
+  html.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0) scale(1)}
   .plan-card,.example-card,.fee-card,.faq-item,.included-item{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
-  .plan-card:hover,.example-card:hover,.fee-card:hover,.faq-item:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(17,56,53,.11)}
+  .plan-card:hover,.example-card:hover,.fee-card:hover,.faq-item:hover{transform:translateY(-7px);box-shadow:0 16px 34px rgba(17,56,53,.15);border-color:#bfd5cf}
   .example-photo{transition:transform .55s cubic-bezier(.2,.7,.2,1)}
   .example-card:hover .example-photo{transform:scale(1.035)}
+  html.motion-ready .hero{background-size:200% 200%;animation:hero-wash 16s ease-in-out infinite alternate}
   .included-item.em{animation:soft-glow 3.2s ease-in-out infinite}
+  .included-arrow{display:inline-block;animation:arrow-nudge 1.8s ease-in-out infinite}
+  .cta-button{animation:cta-breathe 2.8s ease-in-out infinite}
 }
-@keyframes hero-arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-@keyframes soft-glow{0%,100%{box-shadow:0 0 0 rgba(212,175,55,0)}50%{box-shadow:0 5px 20px rgba(212,175,55,.16)}}
+@keyframes hero-wash{from{background-position:0% 50%}to{background-position:100% 50%}}
+@keyframes hero-arrive{from{opacity:0;transform:translateY(24px);filter:blur(4px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes soft-glow{0%,100%{box-shadow:0 0 0 rgba(212,175,55,0)}50%{box-shadow:0 5px 20px rgba(212,175,55,.22)}}
+@keyframes arrow-nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+@keyframes cta-breathe{0%,100%{transform:translateY(0);box-shadow:0 8px 20px rgba(0,0,0,.13)}50%{transform:translateY(-3px);box-shadow:0 13px 26px rgba(0,0,0,.2)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
 </style>
